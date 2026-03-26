@@ -1,0 +1,172 @@
+/* Global Styling */
+body {
+  background-image: linear-gradient(135deg, #6A82FB, #FC5C7D); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+/* Container Styling */
+.container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  z-index: 1;
+  margin-bottom: 30px;
+}
+
+.container h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-size: 1.1em;
+  color: #666;
+  text-align: left;
+}
+
+input[type="text"],
+select,
+input[type="file"] {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1.1em;
+  outline: none;
+  width: 100%;
+}
+
+.container button {
+  margin-top: 20px;
+  padding: 14px;
+  background: #FC5C7D;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.2em;
+  cursor: pointer;
+  width: 100%;
+}
+
+.container button:hover {
+  background: #6A82FB;
+}
+
+/* Badge Styling */
+.badge {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  background-color: #fff;
+  text-align: center;
+  display: none;
+  margin-top: 30px;
+}
+
+.badge-header {
+  background-color: #001f3f;
+  padding: 25px;
+  color: white;
+  text-transform: uppercase;
+}
+
+.badge-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.badge-body img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 5px solid #fff;
+}
+
+.badge-body h2 {
+  margin: 0;
+  font-size: 26px;
+  color: #333;
+}
+
+.badge-body p {
+  font-size: 16px;
+  margin: 0;
+  color: #777;
+}
+
+.badge-body #badgeAccessLevel {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1d72b8;
+  margin-top: 10px;
+}
+
+/* QR Code Styling */
+.badge-qr {
+  margin: 20px auto;
+  width: 120px; /* Fixed width */
+  height: 120px; /* Fixed height */
+  border: 2px solid #1d72b8;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.badge-footer {
+  background-color: #007bff;
+  color: white;
+  padding: 18px;
+}
+
+.badge-footer p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 1em;
+  }
+}
